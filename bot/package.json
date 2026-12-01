@@ -7,9 +7,9 @@
   },
   "dependencies": {
     "itty-router": "^5.0.24",
-    "openai": "^7.65.0"
+    "openai": "^7.66.0"
   },
   "devDependencies": {
-    "wrangler": "^4.168.0"
+    "wrangler": "^4.169.1"
   }
 }
